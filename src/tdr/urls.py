@@ -16,7 +16,6 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path, include
-from agent.views import search_simple
 
 urlpatterns = [
     path('admin/', admin.site.urls),
